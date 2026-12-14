@@ -1,0 +1,85 @@
+{title: Just the Two of Us}
+{artist: Grover Washington Jr. & Bill Withers}
+{key: B}
+{tempo: 96}
+{time: 4/4}
+
+# --- Définitions des diagrammes d'accords (positions compactes) ---
+{define: Bmaj7 base-fret 6 frets 2 x 3 3 2 x}
+{define: Bb7 base-fret 6 frets 1 x 1 2 1 x}
+{define: Ebm7 base-fret 6 frets x 1 x 1 2 1}
+{define: Dbm7 base-fret 4 frets x 1 x 1 2 1}
+{define: Gb7 base-fret 2 frets 1 x 1 2 1 x}
+{define: Amaj7 base-fret 4 frets 2 x 3 3 2 x}
+{define: Ab7 base-fret 4 frets 1 x 1 2 1 x}
+{define: Gmaj7 base-fret 2 frets 2 x 3 3 2 x}
+{define: E9 base-fret 6 frets x 2 1 2 2 x}
+
+# --- Grille principale (Intro / Couplets / Refrain) ---
+{comment: Grille principale (le Ebm7 et Dbm7 de la 2 mesure durent 1 temps chacun, Gb7 deux temps)}
+{start_of_grid: 1+4x8+1}
+| Bmaj7 . . . Bb7 . . . | Ebm7 . Dbm7 . Gb7 . . . | Bmaj7 . . . Bb7 . . .  | Ebm7 . . . . . . |
+{end_of_grid}
+
+{start_of_verse: Couplet 1}
+I [Bmaj7]see the crystal [Bb7]raindrops fall
+And the [Ebm7]beauty of it [Dbm7]all [Gb7]
+Is [Bmaj7]when the sun comes [Bb7]shining through [Ebm7]
+To [Bmaj7]make those rainbows [Bb7]in my mind
+When I [Ebm7]think of you some[Dbm7]time [Gb7]
+And I [Bmaj7]wanna spend some [Bb7]time with you [Ebm7]
+{end_of_verse}
+
+{start_of_chorus: Refrain}
+[Bmaj7]Just the two of [Bb7]us
+[Ebm7]We can make it if we [Dbm7]try [Gb7]
+[Bmaj7]Just the two of [Bb7]us [Ebm7]
+[Bmaj7]Just the two of [Bb7]us
+[Ebm7]Building castles in the [Dbm7]sky [Gb7]
+[Bmaj7]Just the two of [Bb7]us
+You and [Ebm7]I
+{end_of_chorus}
+
+{start_of_verse: Couplet 2}
+We [Bmaj7]look for love, no [Bb7]time for tears
+Wasted [Ebm7]water's all that [Dbm7]is [Gb7]
+And it [Bmaj7]don't make no [Bb7]flowers grow [Ebm7]
+[Bmaj7]Good things might come to [Bb7]those who wait
+Not for [Ebm7]those who wait too [Dbm7]late [Gb7]
+We [Bmaj7]gotta go for [Bb7]all we know [Ebm7]
+{end_of_verse}
+
+{start_of_chorus: Refrain}
+[Bmaj7]Just the two of [Bb7]us
+[Ebm7]We can make it if we [Dbm7]try [Gb7]
+[Bmaj7]Just the two of [Bb7]us [Ebm7]
+[Bmaj7]Just the two of [Bb7]us
+[Ebm7]Building castles in the [Dbm7]sky [Gb7]
+[Bmaj7]Just the two of [Bb7]us
+You and [Ebm7]I
+{end_of_chorus}
+
+{Comment: Pont / Solo (x2)}
+{start_of_grid: 1+4x8+1}
+| Bmaj7 . . . Bb7 . . . | Amaj7 . . . Gb7 . . . | Gmaj7 . . . Gb7 . . . | Bmaj7 . . . E9 . . . |
+{end_of_grid}
+
+
+{start_of_verse: Couplet 3}
+I [Bmaj7]hear the crystal [Bb7]raindrops fall
+On the [Ebm7]window down the [Dbm7]hall [Gb7]
+And it [Bmaj7]becomes the [Bb7]morning dew [Ebm7]
+And [Bmaj7]darling when the [Bb7]morning comes
+And I [Ebm7]see the morning [Dbm7]sun [Gb7]
+I [Bmaj7]wanna be the [Bb7]one with you [Ebm7]
+{end_of_verse}
+
+{start_of_chorus: Refrain final}
+[Bmaj7]Just the two of [Bb7]us
+[Ebm7]We can make it if we [Dbm7]try [Gb7]
+[Bmaj7]Just the two of [Bb7]us [Ebm7]
+[Bmaj7]Just the two of [Bb7]us
+[Ebm7]Building big castles way up [Dbm7]high [Gb7]
+[Bmaj7]Just the two of [Bb7]us
+You and [Ebm7]I
+{end_of_chorus}
