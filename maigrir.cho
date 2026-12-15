@@ -1,0 +1,117 @@
+{title: Maigrir}
+{artist: Sanseverino}
+{key: Fm}
+{time: 4/4}
+
+# --- Définitions des diagrammes d'accords ---
+{define: Fm base-fret 1 frets 1 3 3 1 1 1}
+{define: C7 base-fret 7 frets 2 x 2 3 2 x}
+{define: Gb7 base-fret 2 frets 1 x 1 2 1 x}
+{define: C7/G base-fret 1 frets 3 x 2 3 1 x}
+{define: Db7/Ab base-fret 2 frets 3 x 2 3 1 x}
+{define: Ab base-fret 4 frets 1 3 3 2 1 x fingers T 3 4 2 1 0}
+{define: Abm6 base-fret 3 frets 2 x 1 2 2 x}
+{define: Bbm6 base-fret 5 frets 2 x 1 2 2 x}
+{define: Fm9 base-fret 6 frets x 3 1 3 3 x}
+
+# --- Grilles de référence ---
+{comment: Intro (4x)}
+{start_of_grid: 1+2x4+1}
+| Fm . . . | C7/G . Gb7 . |
+{end_of_grid}
+
+{comment: Couplet}
+{start_of_grid: 1+4x4+1}
+| Fm . . . | C7/G . . . | Ab . . . | Abm6 . . . |
+| Bbm6 . . . | Db7/Ab . . . | C7/G . . . | Bbm6 . . . |
+{end_of_grid}
+
+{comment: Refrain}
+{start_of_grid: 1+4x4+1}
+| Fm . . . | C7/G . . . | Fm . . . | C7/G . . . |
+| Fm . . . | C7/G . . . | Fm . . . | Bbm6 . C7/G . |
+| Fm . . . | Bbm6 . C7/G . | Fm . . . | . . . . |
+{end_of_grid}
+
+{comment: Pont (1x)}
+{start_of_grid: 1+4x4+1}
+| Fm . . . | C7/G . . . | Ab . . . | Bbm6 . C7 . |
+| Fm . . . | C7/G . . . | Ab . . . | Bbm6 . C7 . |
+{end_of_grid}
+
+{comment: ____________________________________________________________}
+{comment: <b>MORCEAU</b>}
+
+# --- Déroulé du morceau ---
+{comment: Intro (4x)}
+{start_of_grid: 1+2x4+1}
+| Fm . . . | C7/G . Gb7 . |
+{end_of_grid}
+
+{start_of_verse: Couplet 1}
+A[Fm]vant, j'a[C7/G]vais une belle peau
+J'étais [Ab]fier et mince, comme un pied de [Abm6]micro
+[Bbm6]Torse nu, pour [Db7/Ab]un oui pour un non
+Quand [C7/G]le soleil fait ses apparitions[Bbm6]
+{end_of_verse}
+
+{start_of_chorus: Refrain}
+[Fm]Maigrir [C7/G]à tout prix
+Devenir [Fm]fin, él[C7/G]ancé, rester dans les [Fm]normes
+É[C7/G]viter les déborde[Fm]ments
+[Fm]Comment [Bbm6]devenir [C7/G]fin sans devenir [Fm]fou ?
+[Fm]Comment [Bbm6]devenir [C7/G]fin sans devenir [Fm]fou ?
+{end_of_chorus}
+
+{comment: Interlude (Intro 2x)}
+{start_of_grid: 1+2x4+1}
+| Fm . . . | C7/G . Gb7 . |
+{end_of_grid}
+
+{start_of_verse: Couplet 2}
+[Fm]En chemise, [C7/G]les jours de détente
+On pou[Ab]vait croire que j'étais le Mike [Abm6]Brant
+À qui [Bbm6]tout allait, qui se sou[Db7/Ab]ciait de rien
+Je met[C7/G]tais du 36, ça m'allait bien[Bbm6]
+{end_of_verse}
+
+{comment: Refrain}
+
+{start_of_bridge: Pont}
+[Fm]J'étais fier comme un pied de [C7/G]micro
+Brillant et creux comme un [Ab]dobro
+Fin comme une corde de [Bbm6]MI
+Triste comme un [C7/G]film de Jacques De[Fm]mi
+Où Catherine Deneuve fait un [C7/G]régime
+Elle voudrait séduire Memphis [Ab]Slim
+Mais BB King, fou de [Bbm6]rage,
+Va s'oppo[C7]ser à leur mariage
+{end_of_bridge}
+
+{start_of_chorus: Refrain (variation)}
+[Fm]Comment [Bbm6]devenir [C7/G]fin sans devenir [Fm]fou ?
+[Fm]Comment [Bbm6]devenir [C7/G]fin sans devenir [Fm]fou ?
+[Fm]Comment [Db7/Ab]devenir [C7/G]fin sans devenir [Fm]fou ?
+[Fm]Comment [Db7/Ab]devenir [C7/G]fin sans deve[Fm]nir ?
+{end_of_chorus}
+
+{start_of_verse: Couplet 3}
+[Fm]Je montrais [C7/G]mon corps d'Apollon,
+Très à [Ab]l'aise dans toutes les situ[Abm6]ations
+Dans les [Bbm6]grands magasins,
+J'ess[Db7/Ab]ayais des maillots de [C7/G]bain sans jamais tirer les ri[Bbm6]deaux
+{end_of_verse}
+
+{start_of_chorus: Refrain final}
+{comment: Refrain, puis :}
+[Fm]Comment [Bbm6]devenir [C7/G]fin sans devenir [Fm]fou ?
+[Fm]Comment [Bbm6]devenir [C7/G]fin sans devenir [Fm]fou ?
+[Fm]Comment [Bbm6]devenir [C7/G]fin sans devenir [Fm]fou ?
+...
+{end_of_chorus}
+
+{comment: Conclusion (4x), puis accord final}
+{start_of_grid: 1+2x4+1}
+| Fm . . . | C7/G . Gb7 . |
+{end_of_grid}
+{comment: Accord final : [Fm9]}
